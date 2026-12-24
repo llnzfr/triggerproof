@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "triggerproof"
+version = "0.1.0"
+description = "Find tracked files that no GitHub Actions workflow would run for, using GitHub's real paths/paths-ignore glob rules."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "llnzfr", email = "263035196+llnzfr@users.noreply.github.com" }]
+keywords = ["github-actions", "ci", "paths", "paths-ignore", "glob", "workflow", "cli"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Software Development :: Quality Assurance",
+  "Topic :: Software Development :: Version Control :: Git",
+]
+
+[project.urls]
+Homepage = "https://github.com/llnzfr/triggerproof"
+Issues = "https://github.com/llnzfr/triggerproof/issues"
+
+[project.scripts]
+triggerproof = "triggerproof.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
