@@ -1,6 +1,17 @@
-# triggerproof
+<p align="center">
+  <img src="assets/banner.svg" alt="triggerproof banner" width="100%">
+</p>
 
-[![CI](https://github.com/llnzfr/triggerproof/actions/workflows/ci.yml/badge.svg)](https://github.com/llnzfr/triggerproof/actions/workflows/ci.yml)
+<h1 align="center">triggerproof</h1>
+
+<p align="center">
+  <a href="https://github.com/llnzfr/triggerproof/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/llnzfr/triggerproof/actions/workflows/ci.yml/badge.svg"></a>
+  <img alt="Python 3.11+" src="https://img.shields.io/badge/python-3.11%2B-3776ab?logo=python&logoColor=white">
+  <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green">
+  <img alt="Dependencies: none" src="https://img.shields.io/badge/dependencies-none-brightgreen">
+  <a href="https://github.com/llnzfr/triggerproof/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/llnzfr/triggerproof?style=flat&logo=github"></a>
+  <a href="https://7owy.fun"><img alt="Support on 7owy.fun" src="https://img.shields.io/badge/%E2%98%95_support-7owy.fun-ff6f91"></a>
+</p>
 
 `triggerproof` is a zero-dependency Python CLI that finds tracked files no
 GitHub Actions workflow would run for. It reads the `on:` section of the
@@ -128,3 +139,15 @@ PYTHONPATH=src python -m unittest discover -s tests -v
 ## License
 
 MIT
+
+## Support this project
+
+If this tool saves you time, you can support its development with crypto:
+
+| Coin | Address |
+| --- | --- |
+| Bitcoin (BTC) | `bc1qnj5js9852vjmumhcdaha4mnhc7xts35s72cgwj` |
+| Ethereum (ETH and EVM chains) | `0x4d294f2d6Aa0561c57BaBF7Bb232F51cC478Ccbe` |
+| Solana (SOL) | `2td52UovFixDkG745QpEkVZaACpBnH1EdDWKej9oihLy` |
+
+More about me at [7owy.fun](https://7owy.fun) · GitHub [@llnzfr](https://github.com/llnzfr).
